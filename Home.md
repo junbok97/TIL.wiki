@@ -49,11 +49,12 @@ ThirdPartyKit.framework가 포함되지 않는 이유는 ThirdPartyKit의 Config
 
 App에 Configurations을 추가할 경우 참조하고 있는 모든 framework의 Configurations를 App과 맞춰줘야 한다.
 
+App에 AnotherFramework 추가
 
-
+AnotherFramework에 QA Configurations를 추가하기 전 App Build Fail
 <img width="1624" alt="17" src="https://github.com/user-attachments/assets/6f3c43c2-d0df-4406-a4f1-98a17c01a6be">
 <img width="1624" alt="18" src="https://github.com/user-attachments/assets/aafa4508-e944-4da5-b14b-6f93a7b2b12b">
 
 
-QA Configurations를 추가한 뒤 Build가 성공한 모습
+AnotherFramework에 QA Configurations를 추가한 후 App Build Success
 <img width="1624" alt="19" src="https://github.com/user-attachments/assets/a9c1d680-ad6c-4c5e-bcf9-a1019c735d73">
