@@ -14,7 +14,7 @@ Targets → Build Setting(All) →  Alternate App Icon Sets 에서 Assets에 추
 
 https://github.com/user-attachments/assets/345e9eda-495d-4ce7-a5f1-4d2f496ffb33
 
-```
+```swift
 import UIKit
 
 class ViewController: UIViewController {
