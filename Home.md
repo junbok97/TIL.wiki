@@ -58,7 +58,9 @@ class ViewController: UIViewController {
 
 
 
-alert이 뜨는게 싫다면 
+alert이 뜨는게 싫다면 아래 함수 호출
+주의해야할 점은 appStore 심사가 거절될 수 있고 UIApplication.shared.setAlternateIconName에선 nil로 값을 주면 기본으로 설정된 appIcon으로 돌아가는데
+setIconWithoutAlert을 사용할 경우엔 기본으로 돌아갈 appIcon을 따로 추가해주어야 함
 
 ```swift
  func setIconWithoutAlert(_ appIconName: String) {
