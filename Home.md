@@ -9,5 +9,48 @@ Assets 에 원하는 AppIcon(BIcon, CIcon, DIcon) 들을 추가
 Targets → Build Setting(All) →  Alternate App Icon Sets 에서 Assets에 추가한 AppIcon(BIcon, CIcon, DIcon) 들을 입력
 <img width="2032" alt="스크린샷 2025-04-19 오후 11 47 22" src="https://github.com/user-attachments/assets/2fdf3797-7be2-4150-a761-44812742e465" />
 
-`UIApplication.shared.setAlternateIconName 호출`
+`UIApplication.shared.setAlternateIconName(string:) 호출`
+
+
+https://github.com/user-attachments/assets/345e9eda-495d-4ce7-a5f1-4d2f496ffb33
+
+`import UIKit
+
+class ViewController: UIViewController {
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+    }
+    
+    
+    @IBAction func buttonTapped(_ sender: Any) {
+        setAppIcon()
+    }
+    
+    func setAppIcon() {
+        
+        let count = (UserDefaults.standard.integer(forKey: "AppIcon") + 1) % 4
+        UserDefaults.standard.setValue(count, forKey: "AppIcon")
+        
+        var iconName: String? = nil
+        switch count {
+        case 1:
+            iconName = "BIcon"
+        case 2:
+            iconName = "CIcon"
+        case 3:
+            iconName = "DIcon"
+        default: break
+        }
+        
+        UIApplication.shared.setAlternateIconName(iconName) { error in
+            if let error = error {
+                print("아이콘 변경 실패: \(error)")
+            } else {
+                print("아이콘 변경 성공!")
+            }
+        }
+    }
+    
+}`
 
